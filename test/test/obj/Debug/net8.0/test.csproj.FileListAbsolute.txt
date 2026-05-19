@@ -1,0 +1,14 @@
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\bin\Debug\net8.0\test.exe
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\bin\Debug\net8.0\test.deps.json
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\bin\Debug\net8.0\test.runtimeconfig.json
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\bin\Debug\net8.0\test.dll
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\bin\Debug\net8.0\test.pdb
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\obj\Debug\net8.0\test.GeneratedMSBuildEditorConfig.editorconfig
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\obj\Debug\net8.0\test.AssemblyInfoInputs.cache
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\obj\Debug\net8.0\test.AssemblyInfo.cs
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\obj\Debug\net8.0\test.csproj.CoreCompileInputs.cache
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\obj\Debug\net8.0\test.dll
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\obj\Debug\net8.0\refint\test.dll
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\obj\Debug\net8.0\test.pdb
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\obj\Debug\net8.0\test.genruntimeconfig.cache
+D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\test\test\obj\Debug\net8.0\ref\test.dll
